@@ -1,0 +1,6 @@
+Nome: qwe
+Idade: 67
+Nome: qwe12
+Idade: 12
+Nome: tyu
+Idade: 78

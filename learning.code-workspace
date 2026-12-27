@@ -8,6 +8,9 @@
 		},
 		{
 			"path": "../numero-secreto"
+		},
+		{
+			"path": "../../../.claude"
 		}
 	],
 	"settings": {}
