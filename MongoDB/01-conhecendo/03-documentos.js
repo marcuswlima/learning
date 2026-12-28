@@ -1,15 +1,13 @@
-db = connect("mongodb://192.168.122.156:27017/Alura_series");
-
 db.series.drop();
 
 
 db.series.insertOne(                  //← collection
    { 
     "Série": "The Walking Dead",                    //← field: value ↘
-    "Ano de lançamento": 2016,
+    "Ano de lançamento": 2010,
     "Temporadas disponíveis": 9,
     "Linguagem": "Inglês",
-    "Genero": ["Drama","Terror","Apocalipce Zumbi"],
+    "Genero": ["Drama","Terror","Apocalipse Zumbi"],
     "IMDb Avaliação": 8.3,
     "Classificação": "18+"
     }

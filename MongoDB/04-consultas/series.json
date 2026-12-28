@@ -1,0 +1,104 @@
+[
+  {
+    "Série": "Inside Edge",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 2,
+    "Linguagem": "Hindi",
+    "Genero": [
+      "Esportes",
+      "Drama"
+    ],
+    "IMDb Avaliação": 8,
+    "Classificação": "18+"
+  },
+  {
+    "Série": "American Gods",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 2,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Ficção científica",
+      "Drama",
+      "Suspense"
+    ],
+    "IMDb Avaliação": 7.8,
+    "Classificação": "18+"
+  },
+  {
+    "Série": "Laakhon Mein Ek",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 2,
+    "Linguagem": "Hindi",
+    "Genero": [
+      "Drama"
+    ],
+    "Classificação": "16+"
+  },
+  {
+    "Série": "This is Us",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 3,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Drama"
+    ],
+    "IMDb Avaliação": 8.7,
+    "Classificação": "16+"
+  },
+  {
+    "Série": "Pushpavalli",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 2,
+    "Linguagem": "Hindi",
+    "Genero": [
+      "Drama",
+      "Comédia"
+    ],
+    "Classificação": "16+"
+  },
+  {
+    "Série": "The American Playboy: The Hugh Hefner Story",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 1,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Drama",
+      "Documentário"
+    ],
+    "Classificação": "18+"
+  },
+  {
+    "Série": "Taken",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 2,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Drama",
+      "Ação"
+    ],
+    "Classificação": "16+"
+  },
+  {
+    "Série": "The Handmaid's Tale",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 3,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Drama"
+    ],
+    "IMDb Avaliação": 8.5,
+    "Classificação": "18+"
+  },
+  {
+    "Série": "Lethal Weapon",
+    "Ano de lançamento": 2017,
+    "Temporadas disponíveis": 3,
+    "Linguagem": "Inglês",
+    "Genero": [
+      "Drama",
+      "Ação"
+    ],
+    "IMDb Avaliação": 7.9,
+    "Classificação": "16+"
+  }
+]
