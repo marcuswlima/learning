@@ -13,3 +13,4 @@ const documentos = db.getCollection(colecao).find(filtro, projecao).toArray();
 
 fs.writeFileSync(saida, EJSON.stringify(documentos, null, 2) + "\n");
 print(`${documentos.length} documento(s) gravado(s) em ${saida}`);
+

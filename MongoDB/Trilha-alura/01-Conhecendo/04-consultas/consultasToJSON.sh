@@ -21,3 +21,4 @@ export COLECAO="series"
 export SAIDA="series.csv"
 
 mongosh "$URI" --quiet --file "consultaToJSON.js"
+

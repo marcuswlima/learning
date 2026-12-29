@@ -1,10 +1,10 @@
 {
 	"folders": [
 		{
-			"path": "../learning.wiki"
+			"path": "."
 		},
 		{
-			"path": "."
+			"path": "../learning.wiki"
 		},
 		{
 			"path": "../numero-secreto"
