@@ -1,0 +1,10 @@
+--apresetar cabeçalho
+.headers on        
+
+--tipo apresentação
+.mode box          
+
+--como o valor null deverá ser apresentado
+.nullvalue NULL    
+
+
