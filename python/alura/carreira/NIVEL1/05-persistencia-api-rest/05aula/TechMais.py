@@ -33,7 +33,7 @@ def criar_produto(nome:str, preco:float)->None:
     banco.commit()
     banco.close()
 
-def listar_proputos()->None:
+def listar_produtos()->None:
     banco = conectar()
     data_set = banco.cursor()
     data_set.execute("""

@@ -11,7 +11,6 @@ def conectar():
     return banco
 
 def criar_tabela_estudantes():
-    print('123')
     banco = conectar()
     create_table = banco.cursor()
     create_table.execute(
